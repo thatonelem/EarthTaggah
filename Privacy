@@ -35,12 +35,9 @@ Some parts of the Game run on servers on Cloudflare. Every request to them inclu
 - map details: your headset asks for the areas of the map you visit for hitsounds and ambience.
 - polls: we save your Meta user ID, the answer you pick, and when. Other players only see the totals.
 - server logs: Cloudflare keeps short-term logs of most of these requests. They can include your IP address, the rough area it comes from, the time, the area of the map you asked for, your Meta user ID, and your items.
- 
-In "Saved only on your headset", take out the word "username" (Ball Hunt saves it too):
-- your settings, color, and when you accepted these terms
 
 <b>Saved only on your headset</b>
-- your settings, username, color, and when you accepted these terms
+- your settings, color, and when you accepted these terms
 - videos you record with the in-game camera, if you have it
 
 <b>Microphone</b>
