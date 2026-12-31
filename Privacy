@@ -31,6 +31,7 @@ This Privacy Policy explains what information Earth Tag (the "game") collects, h
 <b>From services hosted on Cloudflare</b>
 Some parts of the Game run on servers on Cloudflare. Every request to them includes your IP address.
 - sign-in and items: we receive your Meta user ID, your EOS player ID and Meta's one-time sign-in check. We ask Meta whether you own the Game and which items you bought, then send your headset a signed pass. It holds your Meta user ID, your EOS player ID and your items. Your headset shows the pass to our services, and to the headset of the player hosting your server so it can check your items.
+- headset check: we ask Meta whether your headset and copy of the Game are unmodified. We save the answer with your Meta user ID for about 90 days.
 - players online: we use your Meta user ID to count you while the Game is open. We do not save it.
 - map details: your headset asks for the areas of the map you visit for hitsounds and ambience.
 - polls: we save your Meta user ID, the answer you pick, and when. Other players only see the totals.
