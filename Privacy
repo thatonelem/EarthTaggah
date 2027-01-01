@@ -44,7 +44,7 @@ Some parts of the Game run on servers on Cloudflare. Every request to them inclu
 
 <b>Saved only on your headset</b>
 - your settings, color, and when you accepted these terms
-- videos you record with the in-game camera, if you have it
+- videos you record with the in-game camera
 
 <b>Microphone</b>
 The Game asks for microphone permission for voice chat. You can turn it off at any time in your Quest settings. The game still works, but other players will not hear you.
